@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fanta Caju — Sabor do inesperado</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+:root{--orange:#f47721;--yellow:#ffd45a;--green:#234b32;--cream:#fff8e9;--dark:#25251e}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--dark);font-family:'DM Sans',sans-serif}
+header{height:82px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eadfca}
+.logo{font:900 30px 'Outfit';color:var(--orange);letter-spacing:-2px}.logo span{color:var(--green)}
+nav{display:flex;gap:32px}nav a{text-decoration:none;color:var(--dark);font-size:13px;font-weight:700}
+.hero{min-height:610px;padding:80px 10%;background:var(--orange);position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-content{position:relative;z-index:2;max-width:530px}
+.tag{display:inline-block;background:var(--green);color:white;padding:9px 15px;border-radius:30px;font-size:11px;font-weight:800;letter-spacing:1px;margin-bottom:25px}
+.hero h1{font:900 clamp(55px,8vw,100px)/.88 'Outfit';letter-spacing:-5px;color:var(--cream)}
+.hero h1 span{color:var(--yellow)}
+.hero p{color:white;line-height:1.7;margin-top:25px;max-width:400px}
+.cta{display:inline-block;margin-top:30px;padding:16px 25px;border-radius:30px;background:var(--green);color:white;text-decoration:none;font-weight:800;font-size:13px;transition:.3s}
+.cta:hover{background:#173321;transform:translateY(-4px)}
+.hero-decoration{position:absolute;right:-60px;top:50%;transform:translateY(-50%) rotate(-12deg);width:48%;max-width:570px;aspect-ratio:1;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:clamp(100px,19vw,230px)}
+.hero-decoration::after{content:"🍊";filter:drop-shadow(0 20px 10px #a94c1630)}
+.marquee{background:var(--green);color:white;padding:17px;text-align:center;font:800 13px 'Outfit';letter-spacing:3px}
+section{padding:100px 10%}
+.section-label{color:var(--orange);text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:15px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about h2,.faq h2{font:800 clamp(36px,5vw,58px)/1 'Outfit';letter-spacing:-2px}
+.about p{color:#68665c;line-height:1.9;margin-top:22px}
+.about-image{min-height:350px;border-radius:25px;background:#f9d777;display:grid;place-items:center;font-size:130px;position:relative;overflow:hidden}
+.about-image small{position:absolute;bottom:25px;font-size:12px;font-weight:800;color:var(--green);letter-spacing:2px}
+.facts{background:#f3ebd9}.facts h2{font:800 42px 'Outfit';margin-bottom:40px}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.fact{padding:30px;background:var(--cream);border-radius:18px}
+.fact strong{display:block;font:800 24px 'Outfit';color:var(--orange);margin-bottom:12px}
+.fact p{font-size:13px;color:#777166;line-height:1.7}
+.faq{max-width:1000px;margin:auto}.faq h2{margin-bottom:15px}
+.faq-intro{color:#777166;margin-bottom:40px;line-height:1.7}
+.accordion-item{border-bottom:1px solid #e6dac5}
+.accordion-btn{width:100%;border:none;background:transparent;padding:25px 0;display:flex;justify-content:space-between;align-items:center;text-align:left;font:700 18px 'Outfit';cursor:pointer;color:var(--dark)}
+.accordion-btn span:last-child{color:var(--orange);font-size:25px;transition:.3s}
+.accordion-content{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.accordion-content p{color:#777166;line-height:1.8;font-size:14px;padding:0 35px 25px 0}
+.accordion-item.active .accordion-btn span:last-child{transform:rotate(45deg)}
+footer{background:var(--green);color:white;padding:45px 10%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer strong{font:900 28px 'Outfit'}footer p{font-size:11px;color:#d1ddce;margin-top:8px}
+@media(max-width:750px){
+header{padding:0 6%}nav{gap:14px}nav a{font-size:11px}
+.hero{min-height:720px;align-items:flex-start;padding:65px 7%}
+.hero-decoration{width:75%;right:10%;top:auto;bottom:-60px;transform:none}
+section{padding:75px 7%}.about{grid-template-columns:1fr;gap:35px}
+.fact-grid{grid-template-columns:1fr}footer{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">FANTA<span>.</span></div>
+  <nav><a href="#sobre">O sabor</a><a href="#curiosidades">Curiosidades</a><a href="#faq">Dúvidas</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero-content">
+      <div class="tag">UMA IDEIA COM SABOR TROPICAL</div>
+      <h1>CAJU.<br><span>QUE</span><br>LOUCURA.</h1>
+      <p>Tem fruta que combina com o verão. E tem fruta que parece ter nascido para virar uma experiência diferente.</p>
+      <a class="cta" href="#sobre">DESCOBRIR O SABOR ↗</a>
+    </div>
+    <div class="hero-decoration"></div>
+  </div>
+  <div class="marquee">FRUTA BRASILEIRA · PERSONALIDADE DE SOBRA · UM SABOR DIFERENTE</div>
+  <section class="about" id="sobre">
+    <div>
+      <div class="section-label">01 — DE ONDE VEIO A IDEIA?</div>
+      <h2>Um clássico brasileiro com outra personalidade.</h2>
+      <p>O caju já tem seu espaço garantido na mesa dos brasileiros. Está no suco, no doce, na castanha e em tantas outras receitas. Agora, imagine essa fruta ganhando uma versão cheia de atitude.</p>
+      <p>A proposta da Fanta Caju é brincar com o sabor tropical, trazendo uma identidade divertida, marcante e impossível de ignorar.</p>
+    </div>
+    <div class="about-image">🥭<small>FEITO PARA SAIR DO ÓBVIO</small></div>
+  </section>
+  <section class="facts" id="curiosidades">
+    <div class="section-label">02 — UM POUCO MAIS SOBRE O CAJU</div>
+    <h2>Pequenos detalhes, grandes sabores.</h2>
+    <div class="fact-grid">
+      <div class="fact"><strong>01. Tropical</strong><p>O cajueiro é uma planta nativa do Brasil e tem forte presença na região Nordeste.</p></div>
+      <div class="fact"><strong>02. Curioso</strong><p>A castanha fica na parte de fora do pedúnculo, que é a parte carnosa e suculenta do caju.</p></div>
+      <div class="fact"><strong>03. Versátil</strong><p>Suco, doces, geleias e receitas criativas: o caju vai muito além da fruta in natura.</p></div>
+    </div>
+  </section>
+  <section class="faq" id="faq">
+    <div class="section-label">03 — PERGUNTAS FREQUENTES</div>
+    <h2>Ficou curioso?</h2>
+    <p class="faq-intro">Algumas perguntas que provavelmente passaram pela sua cabeça.</p>
+    <div class="accordion-item">
+      <button class="accordion-btn" aria-expanded="false">Afinal, o que é a Fanta Caju?<span>+</span></button>
+      <div class="accordion-content"><p>É o conceito de uma edição temática inspirada no sabor do caju. Uma proposta criativa que mistura uma marca conhecida com uma fruta muito brasileira.</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-btn" aria-expanded="false">O sabor seria muito doce?<span>+</span></button>
+      <div class="accordion-content"><p>A ideia seria equilibrar a doçura com aquele toque frutado característico do caju. Afinal, ninguém quer beber um copo de açúcar, né?</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-btn" aria-expanded="false">Por que escolher o caju?<span>+</span></button>
+      <div class="accordion-content"><p>Porque é uma fruta cheia de identidade, muito presente na cultura brasileira e que merece aparecer em propostas diferentes.</p></div>
+    </div>
+    <div class="accordion-item">
+      <button class="accordion-btn" aria-expanded="false">Já posso encontrar nas lojas?<span>+</span></button>
+      <div class="accordion-content"><p>Esta página é um conceito criativo, não um anúncio de lançamento oficial. Por enquanto, a Fanta Caju fica no campo da imaginação!</p></div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div><strong>FANTA.</strong><p>Uma ideia tropical, feita para despertar curiosidade.</p></div>
+  <p>PROJETO CONCEITUAL • NÃO OFICIAL</p>
+</footer>
+<script>
+const items = document.querySelectorAll('.accordion-item');
+items.forEach(item => {
+  const button = item.querySelector('.accordion-btn');
+  const content = item.querySelector('.accordion-content');
+  button.addEventListener('click', () => {
+    const isOpen = item.classList.contains('active');
+    items.forEach(other => {
+      other.classList.remove('active');
+      other.querySelector('.accordion-content').style.maxHeight = null;
+      other.querySelector('.accordion-btn').setAttribute('aria-expanded', 'false');
+    });
+    if (!isOpen) {
+      item.classList.add('active');
+      button.setAttribute('aria-expanded', 'true');
+      content.style.maxHeight = content.scrollHeight + 'px';
+    }
+  });
+});
+</script>
+</body>
+</html>
